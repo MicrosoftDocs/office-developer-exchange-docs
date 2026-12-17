@@ -31,7 +31,9 @@ RBAC does not require mailbox permissions. To grant mailbox access to an Applica
 
   ```
   New-ServicePrincipal -AppId {Client Application ID in AAD} -ObjectId {Service principal object ID in AAD} -DisplayName {name}
-  ```- Create a Security or Distribution Group and add to the group all the mailboxes that require access. You can use other recipient filter properties to grant access. This example shows only DG.
+  ```
+
+- Create a Security or Distribution Group and add to the group all the mailboxes that require access. You can use other recipient filter properties to grant access. This example shows only DG.
 [New-DistributionGroup (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchange/new-distributiongroup?view=exchange-ps)
 
 - Create Management Scope
