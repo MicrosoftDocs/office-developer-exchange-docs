@@ -12,7 +12,7 @@ localization_priority: Priority
 
 Learn how to create appointments and meetings by using the EWS Managed API or EWS in Exchange.
   
-The essential difference between meetings and appointments is that meetings have attendees, and appointments don't. Both appointments and meetings can be single instances or part of a recurring series, but because appointments don't include attendees, rooms, or resources, they do not require a message to be sent. Internally, Exchange uses the same object for both meetings and appointments. You use the EWS Managed API [Appointment class](https://msdn.microsoft.com/library/microsoft.exchange.webservices.data.appointment%28v=exchg.80%29.aspx) or the EWS [CalendarItem](https://msdn.microsoft.com/library/Title Topic ID Project Name Writer Editor Publish Preview.aspx) element to work with meetings and appointments. 
+The essential difference between meetings and appointments is that meetings have attendees, and appointments don't. Both appointments and meetings can be single instances or part of a recurring series, but because appointments don't include attendees, rooms, or resources, they do not require a message to be sent. Internally, Exchange uses the same object for both meetings and appointments. You use the EWS Managed API [Appointment class](/dotnet/api/microsoft.exchange.webservices.data.appointment) or the EWS [CalendarItem](/exchange/client-developer/web-service-reference/calendaritem) element to work with meetings and appointments.
   
 **Table 1. EWS Managed API methods and EWS operations for working with appointments and meetings**
 
