@@ -34,21 +34,21 @@ RBAC does not require mailbox permissions. To grant mailbox access to an Applica
   ```
 
 - Create a Security or Distribution Group and add to the group all the mailboxes that require access. You can use other recipient filter properties to grant access. This example shows only DG.
-[New-DistributionGroup (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchange/new-distributiongroup?view=exchange-ps)
+[New-DistributionGroup (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchange/new-distributiongroup)
 
 - Create Management Scope
 
   ```
    New-ManagementScope -Name "RBAC Scope" -RecipientRestrictionFilter "MemberOfGroup -eq 'CN=rbac,OU={tenant name}.onmicrosoft.com,DC=COM'"
   ```
-    [New-ManagementRole (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchangepowershell/new-managementrole?view=exchange-ps)
+    [New-ManagementRole (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchangepowershell/new-managementrole)
 
 - Create a Management Role: We support only the SMTP.SendAsApp role, so please ensure to pass it in the role.
 
   ```
   New-ManagementRoleAssignment -Name RBAC -Role 'Application SMTP.SendAsApp' -App {App ID} -CustomResourceScope 'RBAC Scope'
   ```
-     [New-ManagementRoleAssignment (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchangepowershell/new-managementroleassignment?view=exchange-ps)
+     [New-ManagementRoleAssignment (ExchangePowerShell) | Microsoft Learn](/powershell/module/exchangepowershell/new-managementroleassignment)
 
 ### Get an access token
 
